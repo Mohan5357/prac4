@@ -1,0 +1,173 @@
+<html>
+<head>
+<title>Marwadi University</title>
+<style>
+.Header {
+background-color: #2C3E50;
+height: 150px;
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+body {
+margin: 0px;
+background-color: #ECF0F1;
+font-family: Arial, sans-serif;
+}
+.navigation {
+background-color: #18BC9C;
+display: flex;
+flex-direction: row;
+height: 40px;
+justify-content: space-around;
+align-items: center;
+}
+.navigation a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+transition: color 0.3s;
+}
+  color: #2C3E50;
+}
+.content {
+margin: 20px auto;
+width: 80%;
+}
+.box {
+background-color: white;
+padding: 15px;
+margin-bottom: 20px;
+border-radius: 8px;
+box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+}
+.box h2 {
+color: #2C3E50;
+}
+ul {
+margin: 0;
+padding-left: 20px;
+}
+/* --- Gallery styles --- */
+.gallery {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 15px;
+}
+.gallery a {
+background: white;
+border-radius: 8px;
+box-shadow: 0 0 5px rgba(0,0,0,0.2);
+overflow: hidden;
+text-decoration: none;
+color: inherit;display: block;
+}
+.gallery img {
+width: 100%;
+height: 140px; /* keep all thumbs same height */
+object-fit: cover; /* crops nicely */
+display: block;
+}
+.gallery .caption {
+padding: 8px 10px;
+font-weight: 600;
+color: #2C3E50;
+font-size: 14px;
+}
+/* responsive */
+@media (max-width: 900px) {
+.gallery { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+.gallery { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="Header">
+<h1 style="color: whitesmoke;">Marwadi University</h1>
+<h3 style="color: whitesmoke;">Department of Computer Engineering</h3>
+</div>
+<div class="navigation">
+<div><a href="#vision">Vision</a></div>
+<div><a href="#mission">Mission</a></div>
+<div><a href="#psos">Program Specific Outcomes</a></div>
+<div><a href="#courses">Courses Offered</a></div>
+<div><a href="#gallery">Image Gallery</a></div><div><a href="#recruiters">Top Recruiters</a></div>
+</div>
+<div class="content">
+<div class="box" id="vision">
+<h2>Vision</h2>
+<p>To impart quality technical education through research, innovation, and
+teamwork for creating professionally superior and ethically strong manpower that
+meets the global challenges of engineering industries and research
+organizations.</p>
+</div>
+<div class="box" id="mission">
+<h2>Mission</h2>
+<ul>
+<li>Maintain state-of-the-art ICT enabled teaching and learning
+
+methodologies.</li>
+
+<li>Enable graduates to become digital age literates, innovators, and
+
+professionals.</li>
+
+<li>Provide skills, knowledge, and attitudes for success as engineers,
+
+leaders, and entrepreneurs.</li>
+
+<li>Prepare graduates for lifelong learning and career challenges.</li>
+</ul>
+</div>
+<div class="box" id="psos">
+<h2>Program Specific Outcomes (PSOs)</h2>
+<ul>
+<li>Apply knowledge and competence in the design and development of
+
+computer-based systems addressing industrial and social needs.</li>
+<li>Adapt to emerging technological advancements including
+
+cybersecurity, AR/VR, and IoT.</li>
+</ul>
+</div>
+<div class="box" id="courses">
+<h2>Courses Offered</h2>
+<ul>
+<li>B.Tech in Computer Engineering</li>
+<li>B.Tech in Cyber Security</li><li>M.Tech in Computer Engineering</li>
+<li>M.Tech in Computer Science & Engineering</li>
+<li>Ph.D. in Computer Science & Engineering</li>
+</ul>
+</div>
+<div class="box" id="gallery">
+<h2>Image Gallery of Events</h2>
+<div class="gallery">
+<img src="/CSS/image/hackathon.jpeg" alt="Coding Hackathon">
+
+<img src="/CSS/image/seminar.jpeg" alt="Tech Seminar">
+
+<img src="/CSS/image/convocation.jpeg" alt="Convocation Ceremony">
+
+<img src="/CSS/image/workshop.jpeg" alt="Workshop">
+
+</div>
+</div>
+<div class="box" id="recruiters">
+<h2>Top Recruiters</h2>
+<ul>
+<li>TCS</li>
+<li>Infosys</li>
+<li>Capgemini</li>
+<li>Wipro</li>
+<li>LTIMindtree</li>
+<li>Cognizant</li>
+<li>Reliance Industries</li></ul>
+</div>
+</div>
+</body>
+</html>
+.navigation a:hover {
